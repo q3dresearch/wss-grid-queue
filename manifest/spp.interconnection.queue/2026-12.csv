@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+spp.interconnection.queue,https://opsportal.spp.org/Studies/GIActive,2026-12-04T01:13:03Z,200,text/html,773011,b27e1a8b30bb1e07bbaa970186f7365ff08ef912b77ebf0885a8cb0b66b8c365,,,changed,raw/spp.interconnection.queue/2026/12/20261204T011303Z-b27e1a8b30bb.html.gz,,
